@@ -1,0 +1,13 @@
+pandas
+numpy
+plotly
+dash
+scikit-learn
+mlxtend
+prophet
+statsmodels
+geopandas
+pyarrow
+nbformat
+nbclient
+ipykernel
