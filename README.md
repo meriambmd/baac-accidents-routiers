@@ -52,6 +52,14 @@ end of the notebook calls them all and launches the dashboard.
 - **Q4:** OPTICS recovers city-scale hotspots (Paris, Lyon, Marseille, Bordeaux, Rennes, Angers); the
   Paris hotspot has a much lower fatality rate (~1%) than the national average (~5.9%), echoing Q1.
 
+## Viewing the notebook with its figures
+
+GitHub's notebook preview cannot display Plotly figures. To see every figure, either:
+- open the nbviewer link: https://nbviewer.org/github/meriambmd/baac-accidents-routiers/blob/main/Arhab_notebook.ipynb
+- or download `Arhab_notebook.html` (static export of the executed notebook) and open it in a browser.
+
+`Arhab_dashboard.html` is the static export of the dashboard; it opens by double-click, even offline.
+
 ## How to run
 
 ```bash
@@ -66,6 +74,7 @@ The last cell runs `main()`, which builds the result tables, launches the Dash a
 ```
 Arhab_notebook.ipynb   main deliverable (executed, with outputs)
 Arhab_dashboard.html   static dashboard export (evidence it works)
+Arhab_notebook.html    HTML export of the executed notebook (all figures visible)
 requirements.txt
 docs/                    assignment PDF, official BAAC variable codebook, course lab PDFs
 data/<year>/             BAAC csv files, one folder per year (2022-2025)
